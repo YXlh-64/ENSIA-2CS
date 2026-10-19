@@ -1,0 +1,15 @@
+- Is the model user-sepecific or global
+- Handling negative feedback of the user
+- RAG vs learned weights
+
+```
+In my system design architecture, I have set the queries to be augmented first before passing them to the fine tuned LLM, those queries are augmented on the basis of including the key-terms translations for each domain based on computing the similarity during the retrieval, and it also includes fetching sample translations based on how similar they are to the query of the user
+
+Now, I have a key critical questions and concerns to ask:
+
+1. Should the RLHF run for each user individually (I mean shall we optimize for each user individually by periodically updating their vectordb where the translations are stored or we need to train the reward model for all the users and not include any custom vectordb storage for the users)
+
+2. 
+
+2. 
+```
